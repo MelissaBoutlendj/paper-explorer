@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Data (downloaded papers, local database files)
+data/
+
+# Personal Claude files
+.claude/settings.local.json
+CLAUDE.local.md
