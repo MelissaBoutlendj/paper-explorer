@@ -20,11 +20,10 @@ params = {
     "sort": "cited_by_count:desc",
     "per_page": 10,
     "select": "title,publication_year,cited_by_count,authorships",
-    "api_key": API_KEY,
 }
 
 # 3. Call the API
-response = requests.get(URL, params=params, timeout=30)
+response = requests.get(URL, params=params, headers={"Authorization": f"Bearer {API_KEY}"}, timeout=30)
 response.raise_for_status()
 data = response.json()
 
